@@ -1,0 +1,243 @@
+[data-bs-theme="dark"] .mn-hero-form select.form-select {
+    color: #ffffff !important;
+}
+
+[data-bs-theme="dark"] .mn-hero-form select.form-select option {
+    color: #ffffff !important;
+    background-color: #1a2235 !important;
+}
+
+/* Modern Counter Section Styles */
+.modern-counter-section {
+    background-color: #0d1117; /* Darker bg for contrast */
+    overflow: hidden;
+}
+
+.counter-bg-gradient {
+    background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.1) 0%, rgba(13, 17, 23, 0) 50%);
+    pointer-events: none;
+}
+
+.modern-counter-heading h2 {
+    letter-spacing: -0.5px;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px 0 rgba(0, 0, 0, 0.4);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.glass-card.active-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.card-glow {
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, rgba(234, 179, 8, 0.4) 0%, transparent 70%);
+    filter: blur(20px);
+    pointer-events: none;
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.text-info.gradient-text {
+    background: linear-gradient(135deg, #2dd4bf 0%, #06b6d4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.tracking-wider {
+    letter-spacing: 0.05em;
+}
+
+/* Price Display Styles */
+.price-display {
+    line-height: 1;
+}
+
+.price-currency {
+    font-size: 1.5rem;
+    font-weight: 700;
+    vertical-align: super;
+    margin-right: 2px;
+    opacity: 0.85;
+}
+
+.price-amount {
+    font-size: 2.75rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.price-period {
+    font-size: 1rem;
+    font-weight: 500;
+    opacity: 0.6;
+    margin-left: 2px;
+}
+
+/* Save 10% Badge */
+.save-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 20px;
+    margin-left: 6px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Web Application Hosting Section Animations */
+.mn-app-single {
+    transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+    position: relative;
+    border: 1px solid rgba(0,0,0,0.03);
+    overflow: hidden;
+    z-index: 1;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    padding: 40px 20px;
+    height: 100%;
+}
+
+.mn-app-single::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(236, 72, 153, 0.05) 100%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    z-index: -1;
+}
+
+.mn-app-single:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+    border-color: rgba(59, 130, 246, 0.3);
+}
+
+.mn-app-single:hover::before {
+    opacity: 1;
+}
+
+.mn-app-single .feagure-img {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.mn-app-single .feagure-img img {
+    transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+    filter: grayscale(20%);
+    max-height: 100%;
+}
+
+.mn-app-single:hover .feagure-img img {
+    transform: scale(1.15) translateY(-5px);
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1)) grayscale(0%);
+}
+
+.mn-app-single .app-content h3 {
+    transition: color 0.3s ease;
+    font-weight: 700;
+}
+
+.mn-app-single:hover .app-content h3 {
+    color: #3b82f6;
+    background: linear-gradient(135deg, #3b82f6 0%, #ec4899 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Animated glow behind the title */
+.title-glow-effect {
+    position: relative;
+    display: inline-block;
+}
+
+.title-glow-effect::after {
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 60%;
+    background: radial-gradient(circle, rgba(59,130,246,0.15) 0%, transparent 60%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    filter: blur(20px);
+    animation: pulseGlow 4s infinite alternate ease-in-out;
+}
+
+@keyframes pulseGlow {
+    0% { transform: translate(-50%, -50%) scale(0.9); opacity: 0.5; }
+    100% { transform: translate(-50%, -50%) scale(1.1); opacity: 1; }
+}
+
+/* Floating animation for cards wrapper */
+.floating-cards-wrapper {
+    animation: floaty 6s ease-in-out infinite;
+}
+
+@keyframes floaty {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Override feature-list height to show all items */
+.pricing-column .feature-list {
+    height: auto !important;
+    overflow: visible !important;
+}
+
+/* Payment Badge Styles for Light/Dark Theme */
+.payment-badge {
+    cursor: pointer;
+    background-color: var(--bs-tertiary-bg);
+}
+
+.payment-badge:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08) !important;
+    border-color: var(--bs-primary) !important;
+}
+
+[data-bs-theme="dark"] .payment-badge {
+    background-color: rgba(255, 255, 255, 0.03);
+    border-color: rgba(255, 255, 255, 0.08) !important;
+    color: #e2e8f0;
+}
+
+[data-bs-theme="dark"] .payment-badge:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4) !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+}

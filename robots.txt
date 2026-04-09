@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Block development and source files
+Disallow: /src/
+Disallow: /.qoder/
+
+# Sitemap
+Sitemap: https://smikehost.com/sitemap.xml
